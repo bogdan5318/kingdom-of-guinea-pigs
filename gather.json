@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:torchflower_seeds",
+          "weight": 70,
+          "functions": [
+            {
+              "type": "minecraft:set_name",
+              "name": {"text": "Лісове насіння", "color": "white", "italic": false}
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:pitcher_pod",
+          "weight": 25,
+          "functions": [
+            {
+              "type": "minecraft:set_name",
+              "name": {"text": "Рідкісна рослина", "color": "aqua", "italic": false}
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spore_blossom",
+          "weight": 5,
+          "functions": [
+            {
+              "type": "minecraft:set_name",
+              "name": {"text": "Легендарна квітка", "color": "light_purple", "italic": false}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
